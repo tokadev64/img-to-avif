@@ -1,0 +1,21 @@
+{
+	"name": "@img-to-avif/web",
+	"exports": "./src/main.ts",
+	"compilerOptions": {
+		"lib": ["ESNext", "DOM", "DOM.Iterable"],
+		"jsx": "react-jsx",
+		"jsxImportSource": "vue"
+	},
+	"imports": {
+		"vue": "npm:vue@^3.5",
+		"@vitejs/plugin-vue": "npm:@vitejs/plugin-vue@^5",
+		"vite": "npm:vite@^6",
+		"jszip": "npm:jszip@^3.10",
+		"file-saver": "npm:file-saver@^2.0"
+	},
+	"tasks": {
+		"dev": "deno run -A npm:vite",
+		"build": "deno run -A npm:vite build",
+		"preview": "deno run -A npm:vite preview"
+	}
+}

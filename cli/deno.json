@@ -1,0 +1,8 @@
+{
+	"name": "@img-to-avif/cli",
+	"exports": "./compress-to-avif.ts",
+	"imports": {
+		"@std/fs": "jsr:@std/fs@^1",
+		"@std/path": "jsr:@std/path@^1"
+	}
+}
