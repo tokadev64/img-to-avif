@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.13.1/.schema/devbox.schema.json",
+  "packages": [
+    "deno@latest",
+    "biome@latest"
+  ],
+  "shell": {
+    "init_hook": [
+      "echo 'img-to-avif dev environment ready'"
+    ],
+    "scripts": {
+      "dev": "deno task web:dev",
+      "build": "deno task web:build",
+      "test": "deno task web:test",
+      "lint": "deno task lint"
+    }
+  }
+}

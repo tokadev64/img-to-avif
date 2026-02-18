@@ -1,0 +1,14 @@
+{
+  "workspace": ["./cli", "./web"],
+  "nodeModulesDir": "auto",
+  "tasks": {
+    "cli:avif": "deno run --allow-read --allow-write --allow-run cli/compress-to-avif.ts",
+    "cli:avif-gpu": "deno run --allow-read --allow-write --allow-run cli/compress-to-avif-gpu.ts",
+    "web:dev": "cd web && deno task dev",
+    "web:build": "cd web && deno task build",
+    "web:preview": "cd web && deno task preview",
+    "web:test": "deno test web/tests/ --allow-read --allow-write --allow-net",
+    "lint": "deno run -A npm:@biomejs/biome check .",
+    "lint:fix": "deno run -A npm:@biomejs/biome check --write ."
+  }
+}
